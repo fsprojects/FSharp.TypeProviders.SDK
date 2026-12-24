@@ -1,3 +1,15 @@
+#### 8.12.0 - December 24, 2026
+
+- Bug fix: Members added to a `ProvidedTypeDefinition` after a name lookup are now visible to `GetNestedType`/`GetMethod`/`GetField`/`GetProperty`/`GetEvent` (#546)
+- Bug fix: `ProvidedTypeDefinition.GetHashCode` includes the declaring type for nested types and accepts a null namespace (#546)
+- Bug fix: Fix a memory leak of translated quotation variables in `ProvidedTypesContext` (#546)
+- Bug fix: Make variable and assembly table access in `ProvidedTypesContext` thread-safe (#526)
+- Performance: Stop re-deserializing quotation patterns for each generated member body (#520, #546)
+- Performance: Hash whole byte arrays in the blob heap, avoiding collisions such as XML docs with a shared prefix (#546)
+- Tests: Cover the `ProvidedTypeBuilder.MakeTupleType` `isStruct` overload and large tuple encoding (#541)
+- Refactor: Use `isNull` for `BaseType` checks (#538)
+- Docs: Correct the .NET SDK prerequisite in the quick start guide (#542)
+
 #### 8.11.0 - May 7, 2026
 
 - Tests: Add regression test for `System.Type` custom attribute constructor argument round-trip (covers the 8.4.0 `decodeILCustomAttribData` fix)
