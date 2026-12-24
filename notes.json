@@ -6,7 +6,26 @@
   },
   "issues": [],
   "fixes": [],
-  "checks": [],
+  "checks": [
+    {
+      "area": "release",
+      "checked_at": "2026-12-24",
+      "result": "Opened draft PR for 8.12.0 release notes (branch repo-assist/eng-release-8.12.0-20261224)",
+      "follow_up": "Check PR state before proposing another release"
+    },
+    {
+      "area": "build",
+      "checked_at": "2026-12-24",
+      "result": "dotnet failed in sandbox: IOException on NuGet-Migrations mutex; build and tests not run",
+      "follow_up": "Retry next run before making code changes"
+    }
+  ],
   "completed_actions": [],
-  "priorities": []
+  "priorities": [
+    {
+      "task": 9,
+      "item": "Regression tests for #546",
+      "note": "Late AddMember visibility and nested-type GetHashCode; needs a working dotnet"
+    }
+  ]
 }
